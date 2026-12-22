@@ -4,8 +4,8 @@ go 1.26.7
 
 require (
 	github.com/cyphar/filepath-securejoin v0.7.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	golang.org/x/sys v0.51.0
 )
 
